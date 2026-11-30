@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirGesture Control</string>
+    <string name="accessibility_service_label">AirGesture Touch Control</string>
+    <string name="accessibility_service_description">Executes hands-free taps, swipes, scrolling, Back, Home, and Recent Apps gestures using on-device hand tracking. Does not collect or transmit screen content.</string>
+
+    <string name="notif_channel_name">Hand Tracking Service</string>
+    <string name="notif_channel_desc">Persistent notification keeping hands-free camera tracking active across other apps.</string>
+    <string name="notif_title_active">AirGesture Tracking Active</string>
+    <string name="notif_title_paused">AirGesture Tracking Paused</string>
+    <string name="notif_title_interrupted">Camera In Use by Another App</string>
+    <string name="notif_text_active">Tracking %1$s finger (%2$s). Service stays alive in background.</string>
+    <string name="notif_text_paused">Show an open palm to resume, or tap Resume below.</string>
+    <string name="notif_text_interrupted">Waiting for camera to become available again to resume automatically.</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="btn_start_tracking">Start Tracking</string>
+    <string name="btn_stop_tracking">Stop Tracking</string>
+    <string name="btn_pause_tracking">Pause</string>
+    <string name="btn_resume_tracking">Resume</string>
+    <string name="btn_open_accessibility">Enable Accessibility</string>
+    <string name="btn_grant_camera">Grant Camera</string>
+    <string name="btn_grant_notifications">Allow Notifications</string>
+
+    <string name="section_camera_preview">Camera Preview</string>
+    <string name="section_tracking_status">Hand Tracking Status</string>
+    <string name="section_selected_finger">Selected Finger</string>
+    <string name="section_permissions">Permissions &amp; Accessibility</string>
+    <string name="section_gesture_settings">Gesture Settings</string>
+    <string name="section_pointer_calibration">Pointer Calibration</string>
+    <string name="section_volume_settings">Volume Control Settings</string>
+    <string name="section_performance_settings">Performance Settings</string>
+    <string name="section_limitations">Android System Limitations</string>
+
+    <string name="perm_camera_why">Required for on-device hand landmark detection. All frames stay on your device.</string>
+    <string name="perm_accessibility_why">Required to dispatch real taps, swipes, scrolling, Back, Home, and Recent Apps across apps.</string>
+    <string name="perm_notification_why">Required on Android 13+ to show the persistent service indicator so Android does not close tracking in the background.</string>
+</resources>

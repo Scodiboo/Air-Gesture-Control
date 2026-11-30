@@ -1,0 +1,6 @@
+{
+  "name": "AirGesture Control",
+  "description": "On-device AI hand gesture controller for hands-free Android navigation, touch actions, and volume control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
